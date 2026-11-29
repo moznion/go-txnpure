@@ -1,5 +1,7 @@
 # Changelog
 
+## [v0.2.1](https://github.com/moznion/go-txnpure/compare/v0.2.0...v0.2.1) - 2026-11-29
+
 ## [v0.2.0](https://github.com/moznion/go-txnpure/compare/v0.1.0...v0.2.0) - 2026-08-09
 
 - Export the transaction state machine as Session for native-driver integrations by @moznion in https://github.com/moznion/go-txnpure/pull/9
